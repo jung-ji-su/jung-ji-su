@@ -1,7 +1,5 @@
 # 정지수
 
-웹 서비스 개발 포트폴리오입니다.
-
 <br>
 
 ## [주식 AI 분석 플랫폼](https://jung-ji-su.github.io/portfolio/stock/)
