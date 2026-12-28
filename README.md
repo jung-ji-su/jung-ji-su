@@ -34,16 +34,12 @@
 
 ## [커플 미니홈피](https://jung-ji-su.github.io/portfolio/minihome/)
 
-<p><img src="images/minihome.png" height="360" alt="커플 미니홈피 화면"></p>
+<p><img src="images/minihome.png" width="680" alt="공유 캘린더, 근무표, 미니룸 화면"></p>
 
-일정·일기 공유와 가상 공간 꾸미기를 결합한 커플 전용 모바일 웹앱(PWA)
+공유 캘린더를 중심으로 일정과 일상을 함께 기록하는 커플 전용 모바일 웹앱(PWA)
 
 - **언어:** JavaScript
 - **환경:** React, Vite, Firebase, Cloud Functions, PWA
-- **주요 기능:** 공유 캘린더, 일기, 푸시 알림, 사진 촬영·합성, 미니룸, 농장, 방탈출 게임
+- **주요 기능:** 공유 캘린더(일정·근무표·공휴일), 일정 알림, 사진 일기, 네컷 사진, 미니룸, 농장, 방탈출 게임
 
 [포트폴리오 보기](https://jung-ji-su.github.io/portfolio/minihome/) · [요약](https://github.com/jung-ji-su/portfolio/tree/main/minihome)
-
-<br>
-
-<sub>소스 코드는 비공개입니다.</sub>
