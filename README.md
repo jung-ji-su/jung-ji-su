@@ -35,40 +35,29 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://jung-ji-su.github.io/stock-analyzer/portfolio.html">
-        <img src="images/stock.png" alt="주식 AI 분석 플랫폼 화면" width="100%">
-      </a>
-      <h3>📈 주식 AI 분석 플랫폼</h3>
-      <p>한국·미국 주식의 차트, 수급, 뉴스를 분석하고 모의투자를 제공하는 웹 서비스</p>
-      <sub>Next.js · Oracle Database 26ai · Firebase · Vercel · Oracle Cloud</sub>
-      <br><br>
-      <a href="https://jung-ji-su.github.io/stock-analyzer/portfolio.html">포트폴리오</a> ·
-      <a href="https://github.com/jung-ji-su/stock-analyzer">GitHub</a> ·
-      <a href="https://stock-analyzer-opal-seven.vercel.app">서비스</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://jung-ji-su.github.io/portfolio/metrohub/">
-        <img src="images/metrohub.png" alt="MetroHub 화면" width="100%">
-      </a>
-      <h3>🚇 MetroHub</h3>
-      <p>서울 지하철의 실시간 열차 위치, 도착 정보, 경로를 제공하는 모바일 웹 서비스</p>
-      <sub>Spring Boot · MyBatis · MySQL · Kafka · SvelteKit · Kubernetes</sub>
-      <br><br>
-      <a href="https://jung-ji-su.github.io/portfolio/metrohub/">포트폴리오</a> ·
-      <a href="https://github.com/jung-ji-su/portfolio/tree/main/metrohub">요약</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://jung-ji-su.github.io/portfolio/minihome/">
-        <img src="images/minihome.png" alt="커플 미니홈피 화면" width="100%">
-      </a>
-      <h3>🐷 커플 미니홈피</h3>
-      <p>공유 캘린더를 중심으로 일정과 일상을 함께 기록하는 커플 전용 모바일 웹앱(PWA)</p>
-      <sub>React · Vite · Firebase · Cloud Functions · PWA</sub>
-      <br><br>
-      <a href="https://jung-ji-su.github.io/portfolio/minihome/">포트폴리오</a> ·
-      <a href="https://github.com/jung-ji-su/portfolio/tree/main/minihome">요약</a>
-    </td>
+    <td width="33%" valign="top"><a href="https://jung-ji-su.github.io/stock-analyzer/portfolio.html"><img src="images/thumb-stock.png" alt="주식 AI 분석 플랫폼 화면" width="100%"></a></td>
+    <td width="33%" valign="top"><a href="https://jung-ji-su.github.io/portfolio/metrohub/"><img src="images/thumb-metrohub.png" alt="MetroHub 화면" width="100%"></a></td>
+    <td width="33%" valign="top"><a href="https://jung-ji-su.github.io/portfolio/minihome/"><img src="images/thumb-minihome.png" alt="커플 미니홈피 화면" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><h3>📈 주식 AI 분석 플랫폼</h3></td>
+    <td width="33%" valign="top"><h3>🚇 MetroHub</h3></td>
+    <td width="33%" valign="top"><h3>🐷 커플 미니홈피</h3></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">한국·미국 주식의 차트, 수급, 뉴스를 분석하고 모의투자를 제공하는 웹 서비스</td>
+    <td width="33%" valign="top">서울 지하철의 실시간 열차 위치, 도착 정보, 경로를 제공하는 모바일 웹 서비스</td>
+    <td width="33%" valign="top">공유 캘린더를 중심으로 일정과 일상을 함께 기록하는 커플 전용 모바일 웹앱(PWA)</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><sub>Next.js · Oracle Database 26ai · Firebase · Vercel · Oracle Cloud</sub></td>
+    <td width="33%" valign="top"><sub>Spring Boot · MyBatis · MySQL · Kafka · SvelteKit · Kubernetes</sub></td>
+    <td width="33%" valign="top"><sub>React · Vite · Firebase · Cloud Functions · PWA</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://jung-ji-su.github.io/stock-analyzer/portfolio.html">포트폴리오</a> · <a href="https://github.com/jung-ji-su/stock-analyzer">GitHub</a> · <a href="https://stock-analyzer-opal-seven.vercel.app">서비스</a></td>
+    <td width="33%" valign="top"><a href="https://jung-ji-su.github.io/portfolio/metrohub/">포트폴리오</a> · <a href="https://github.com/jung-ji-su/portfolio/tree/main/metrohub">요약</a></td>
+    <td width="33%" valign="top"><a href="https://jung-ji-su.github.io/portfolio/minihome/">포트폴리오</a> · <a href="https://github.com/jung-ji-su/portfolio/tree/main/minihome">요약</a></td>
   </tr>
 </table>
 
