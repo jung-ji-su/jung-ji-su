@@ -2,7 +2,7 @@
 
 <br>
 
-## [주식 AI 분석 플랫폼](https://jung-ji-su.github.io/portfolio/stock/)
+## [주식 AI 분석 플랫폼](https://jung-ji-su.github.io/stock-analyzer/portfolio.html)
 
 <p><img src="images/stock.png" height="360" alt="주식 AI 분석 플랫폼 화면"></p>
 
@@ -12,7 +12,7 @@
 - **환경:** Next.js, Node.js, Oracle Database 26ai, Firebase, Vercel, Oracle Cloud
 - **주요 기능:** AI 종목 분석, 종목 스캐너, 시장 지도, 유사 차트 검색, 모의투자, 백테스트
 
-[포트폴리오 보기](https://jung-ji-su.github.io/portfolio/stock/) · [요약](https://github.com/jung-ji-su/portfolio/tree/main/stock) · [서비스 바로가기](https://stock-analyzer-opal-seven.vercel.app)
+[포트폴리오 보기](https://jung-ji-su.github.io/stock-analyzer/portfolio.html) · [요약](https://github.com/jung-ji-su/stock-analyzer) · [서비스 바로가기](https://stock-analyzer-opal-seven.vercel.app)
 
 <br>
 
