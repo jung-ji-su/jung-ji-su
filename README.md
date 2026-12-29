@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  Java · Spring Boot 기반 백엔드 개발자입니다.<br>
-  금융·공공 SI 프로젝트를 수행하며, 개인 프로젝트로 서비스를 직접 만들고 배포하고 있습니다.
-</p>
-
-<p align="center">
   <a href="mailto:jjsu95@naver.com">
     <img src="https://img.shields.io/badge/jjsu95@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" />
   </a>
