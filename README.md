@@ -61,6 +61,12 @@
   </tr>
 </table>
 
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jung-ji-su/jung-ji-su/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=80&section=footer" />
 </p>
