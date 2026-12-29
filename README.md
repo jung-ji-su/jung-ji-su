@@ -2,12 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=180&section=header&text=Jung%20Ji%20Su&fontSize=48&fontAlignY=38&fontColor=58A6FF&animation=fadeIn&desc=Backend%20Developer%20%7C%20Fullstack%20Capable&descAlignY=58&descSize=16&descColor=8B949E" />
 </p>
 
-<p align="center">
-  <a href="mailto:jjsu95@naver.com">
-    <img src="https://img.shields.io/badge/jjsu95@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" />
-  </a>
-</p>
-
 ---
 
 ## 🛠 Tech Stack
